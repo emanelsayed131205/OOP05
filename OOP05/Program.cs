@@ -5,6 +5,7 @@
         static void Main(string[] args)
         {
             #region theoretical qiestions
+
             /**Q1:
              * A.It copies only the reference (memory address), so both variables point to the same object in heap memory
              * B.No, it does not create a new object. It creates another pointer/reference pointing to the same existing memory location.
